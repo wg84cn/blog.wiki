@@ -16,3 +16,4 @@
 # 系统分析
 
 ## 实体关系（ER）分析
+![实体关系图（基础信息部分）](https://github.com/wg84cn/blog/blob/master/assets/img/ER-Design-sso.png)
